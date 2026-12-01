@@ -1,10 +1,10 @@
 :root {
     --package-height: 300px;
     --package-width: 300px;
-    --package-color: color-mix(in srgb, var(--color-accent-3) 70%, var(--color-bg));
+    --package-color: color-mix(in srgb, var(--color-accent-4) 70%, var(--color-bg));
     --package-color-side: color-mix(in srgb, var(--package-color) 90%, black);
     --package-color-top: color-mix(in srgb, var(--package-color) 90%, white);
-    --ribbon-color: color-mix(in srgb, var(--color-accent-2) 70%, var(--color-bg));
+    --ribbon-color: color-mix(in srgb, var(--color-accent-3) 70%, var(--color-bg));
     --ribbon-middle: calc(var(--package-height) / 12);
     --ribbon-half: calc((var(--package-width) - var(--ribbon-middle)) / 2);
     --ribbon-sides: calc(var(--ribbon-half) - var(--ribbon-middle) * 2);
@@ -180,8 +180,8 @@ button p {
 }
 
 .open {
-    /* List has 8 items × ~30px = ~240px, add extra 40px buffer for last item */
-    transform: translateY(280px);
+    /* List has ? items × ~30px = ~30px, add extra 40px buffer for last item */
+    transform: translateY(70px);
     transition: transform 1.5s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
