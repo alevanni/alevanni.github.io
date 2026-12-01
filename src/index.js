@@ -270,8 +270,9 @@ const tabProjects = {
     },
     "Advent of Code": {
         description: descriptions.value['Advent of Code'], projects: [
-            { name: 'Advent of Code 2025', liveLink: './src/domains/aoc-2025/aoc-2025.html', background: './../src/assets/projectsBackground/aoc-2025.png', year: '2025', tech: ['HTML', 'CSS', 'VueJS'], description: 'Decorate the North Pole before December 12th!!' },
-            { name: 'Advent of Code 2024', liveLink: './src/domains/aoc-2024/aoc-2024.html', background: './../src/assets/projectsBackground/aoc-2024.png', year: '2025', tech: ['HTML', 'CSS', 'VueJS'], description: 'Can you find the Chief Historian??' }
+            { name: 'Advent of Code 2026', liveLink: '/src/domains/aoc-2026/aoc-2026.html', background: './../src/assets/projectsBackground/aoc-2024.png', year: '2026', tech: ['HTML', 'CSS', 'VueJS'], description: 'Can you ...??' },
+            { name: 'Advent of Code 2025', liveLink: '/src/domains/aoc-2025/aoc-2025.html', background: './../src/assets/projectsBackground/aoc-2025.png', year: '2025', tech: ['HTML', 'CSS', 'VueJS'], description: 'Decorate the North Pole before December 12th!!' },
+            { name: 'Advent of Code 2024', liveLink: '/src/domains/aoc-2024/aoc-2024.html', background: './../src/assets/projectsBackground/aoc-2024.png', year: '2025', tech: ['HTML', 'CSS', 'VueJS'], description: 'Can you find the Chief Historian??' },
         ]
     },
     "Backend": {
