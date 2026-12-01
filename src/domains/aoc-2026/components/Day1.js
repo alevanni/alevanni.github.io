@@ -13,7 +13,7 @@ export const Day1 = {
         }
     },
     async mounted() {
-        const response = await fetch('https://alevanni.github.io/src/domains/aoc-2026/inputs/day-1.txt');
+        const response = await fetch('/src/domains/aoc-2026/inputs/day-1.txt');
         this.input = await response.text();
     },
     template: `<div><h1>{{this.name}}</h1>
@@ -25,12 +25,53 @@ export const Day1 = {
     </div>`,
     methods: {
         part1() {
-            
+            let max = [];
+            let maxIds = [];
+            let ids = this.input.split('\n');
+            let counts = {};
+            for (let i = 0; i < ids.length; i++) {
+                // It's the first time i encounter that id
+                if (ids.indexOf(ids[i]) == i) {
+                    counts[ids[i]] = 1;
+                }
+                else { // it's at least the second apparition
+                    counts[ids[i]] = counts[ids[i]] + 1;
+                }
 
+            }
+           
+            for (let j = 0; j < 3; j++) {
+                max[j] = Math.max(...Object.values(counts));
+                maxIds[j] = Object.keys(counts)[Object.values(counts).indexOf(max[j])];
+                delete counts[maxIds[j]];
+            }
+
+            this.solution = maxIds[0] * maxIds[1] * maxIds[2];
 
         },
         part2() {
-            
+            let min = [];
+            let minIds = [];
+            let ids = this.input.split('\n');
+            let counts = {};
+            for (let i = 0; i < ids.length; i++) {
+                // It's the first time i encounter that id
+                if (ids.indexOf(ids[i]) == i) {
+                    counts[ids[i]] = 1;
+                }
+                else { // it's at least the second apparition
+                    counts[ids[i]] = counts[ids[i]] + 1;
+                }
+            }
+
+            for (let j = 0; j < 3; j++) {
+                min[j] = Math.min(...Object.values(counts));
+                minIds[j] = Object.keys(counts)[Object.values(counts).indexOf(min[j])];
+                delete counts[minIds[j]];
+            }
+
+            this.solution = minIds[0] * minIds[1] * minIds[2];
+
         },
 
     }

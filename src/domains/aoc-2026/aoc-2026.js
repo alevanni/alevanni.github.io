@@ -14,7 +14,7 @@ createApp({
             active: Placeholder,
             open: false,
             days: [
-                {component: Day1, parts: 1},
+                {component: Day1, parts: 2},
             ]
         }
     },
