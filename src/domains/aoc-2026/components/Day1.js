@@ -8,7 +8,6 @@ export const Day1 = {
             exampleInput: ("57\n57\n55\n57\n76\n78\n57\n45\n43\n78\n43\n76\n43\n78\n57\n45\n57\n76\n43\n43\n76").split('\n'),
             solution: 0,
             input: "",
-            dialNumbers: 100,
             name: 'Dusty Shed',
         }
     },
