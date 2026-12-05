@@ -4,6 +4,7 @@ import Navbar from "../../components/Navbar.js";
 import {Placeholder} from "./components/Placeholder.js";
 import { Day1 } from "./components/Day1.js";
 import { Day2 } from "./components/Day2.js";
+import { Day3 } from "./components/Day3.js";
 
 const components = {
     Placeholder: defineAsyncComponent(() => import('./components/Placeholder.js'))
@@ -17,6 +18,7 @@ createApp({
             days: [
                 {component: Day1, parts: 2},
                 {component: Day2, parts: 2},
+                {component: Day3, parts: 1},
             ]
         }
     },

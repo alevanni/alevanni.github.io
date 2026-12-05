@@ -181,7 +181,7 @@ button p {
 
 .open {
     /* List has ? items × ~30px = ~30px, add extra 40px buffer for last item */
-    transform: translateY(70px);
+    transform: translateY(180px);
     transition: transform 1.5s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
