@@ -18,7 +18,7 @@ createApp({
             days: [
                 {component: Day1, parts: 2},
                 {component: Day2, parts: 2},
-                {component: Day3, parts: 1},
+                {component: Day3, parts: 2},
             ]
         }
     },
